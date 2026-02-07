@@ -1,7 +1,5 @@
-﻿using Microsoft.Owin;
+using Microsoft.AspNetCore.Owin;
 using Owin;
-
-[assembly: OwinStartup(typeof(Bookstore.Web.Startup))]
 
 namespace Bookstore.Web
 {
@@ -9,13 +7,17 @@ namespace Bookstore.Web
     {
         public void Configuration(IAppBuilder app)
         {
-            LoggingSetup.ConfigureLogging();
+            // TODO: LoggingSetup.ConfigureLogging() - Implement logging configuration or move to Program.cs
+            // LoggingSetup.ConfigureLogging();
 
-            ConfigurationSetup.ConfigureConfiguration();
+            // TODO: ConfigurationSetup.ConfigureConfiguration() - Implement configuration setup or move to Program.cs
+            // ConfigurationSetup.ConfigureConfiguration();
 
-            DependencyInjectionSetup.ConfigureDependencyInjection(app);
+            // TODO: DependencyInjectionSetup.ConfigureDependencyInjection(app) - Implement DI setup or move to Program.cs
+            // DependencyInjectionSetup.ConfigureDependencyInjection(app);
 
-            AuthenticationConfig.ConfigureAuthentication(app);
+            // TODO: AuthenticationConfig.ConfigureAuthentication(app) - Implement authentication setup or move to Program.cs
+            // AuthenticationConfig.ConfigureAuthentication(app);
         }
     }
 }
