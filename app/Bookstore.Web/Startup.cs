@@ -1,21 +1,18 @@
-﻿using Microsoft.Owin;
-using Owin;
+using Microsoft.AspNetCore.Owin;
 
-[assembly: OwinStartup(typeof(Bookstore.Web.Startup))]
+using Microsoft.AspNetCore.Builder;
 
 namespace Bookstore.Web
 {
     public class Startup
     {
-        public void Configuration(IAppBuilder app)
+        public void Configure(IApplicationBuilder app)
         {
-            LoggingSetup.ConfigureLogging();
+// LoggingSetup.ConfigureLogging(); // TODO: Configure NLog in Program.cs using NLog.Web.AspNetCore
 
-            ConfigurationSetup.ConfigureConfiguration();
-
-            DependencyInjectionSetup.ConfigureDependencyInjection(app);
-
-            AuthenticationConfig.ConfigureAuthentication(app);
+            // Configuration is now handled in Program.cs through IConfiguration dependency injection
+// DependencyInjection is now configured in Program.cs using builder.Services
+// TODO: Configure Authentication in Program.cs using builder.Services.AddAuthentication() and app.UseAuthentication()
         }
     }
 }
