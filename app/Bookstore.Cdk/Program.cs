@@ -1,4 +1,4 @@
-﻿using Amazon.CDK;
+using Amazon.CDK;
 using Bookstore.Common;
 
 namespace Bookstore.Cdk;
@@ -19,9 +19,9 @@ internal sealed class Program
         app.Synth();
     }
 
-    private static Environment MakeEnv(string account = null, string region = null)
+    private static Amazon.CDK.Environment MakeEnv(string account = null, string region = null)
     {
-        return new Environment
+        return new Amazon.CDK.Environment
         {
             Account = account ?? System.Environment.GetEnvironmentVariable("CDK_DEFAULT_ACCOUNT"),
             Region = region ?? System.Environment.GetEnvironmentVariable("CDK_DEFAULT_REGION")
